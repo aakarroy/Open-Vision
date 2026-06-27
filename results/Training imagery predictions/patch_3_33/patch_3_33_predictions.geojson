@@ -1,0 +1,7 @@
+{
+"type": "FeatureCollection",
+"name": "patch_3_33_predictions",
+"features": [
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 0.0, 511.0 ], [ 0.0, 512.0 ], [ 1.0, 512.0 ], [ 1.0, 511.0 ], [ 0.0, 511.0 ] ] ] } }
+]
+}

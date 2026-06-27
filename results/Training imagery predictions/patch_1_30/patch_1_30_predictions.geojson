@@ -1,0 +1,13 @@
+{
+"type": "FeatureCollection",
+"name": "patch_1_30_predictions",
+"features": [
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 0.0, 339.0 ], [ 0.0, 342.0 ], [ 1.0, 342.0 ], [ 1.0, 339.0 ], [ 0.0, 339.0 ] ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 511.0, 381.0 ], [ 511.0, 388.0 ], [ 512.0, 388.0 ], [ 512.0, 381.0 ], [ 511.0, 381.0 ] ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 6.0, 411.0 ], [ 6.0, 413.0 ], [ 7.0, 413.0 ], [ 7.0, 411.0 ], [ 6.0, 411.0 ] ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 0.0, 507.0 ], [ 0.0, 512.0 ], [ 62.0, 512.0 ], [ 62.0, 511.0 ], [ 23.0, 511.0 ], [ 23.0, 510.0 ], [ 26.0, 510.0 ], [ 26.0, 509.0 ], [ 5.0, 509.0 ], [ 5.0, 508.0 ], [ 2.0, 508.0 ], [ 2.0, 509.0 ], [ 1.0, 509.0 ], [ 1.0, 507.0 ], [ 0.0, 507.0 ] ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 64.0, 511.0 ], [ 64.0, 512.0 ], [ 79.0, 512.0 ], [ 79.0, 511.0 ], [ 64.0, 511.0 ] ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 101.0, 511.0 ], [ 101.0, 512.0 ], [ 112.0, 512.0 ], [ 112.0, 511.0 ], [ 101.0, 511.0 ] ] ] } },
+{ "type": "Feature", "properties": { }, "geometry": { "type": "Polygon", "coordinates": [ [ [ 113.0, 511.0 ], [ 113.0, 512.0 ], [ 115.0, 512.0 ], [ 115.0, 511.0 ], [ 113.0, 511.0 ] ] ] } }
+]
+}

@@ -1,0 +1,16 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+segmentation-models-pytorch
+albumentations
+opencv-python-headless
+rasterio
+geopandas
+shapely
+ultralytics
+pandas
+matplotlib
+tqdm
+scikit-learn
+requests
+numpy
